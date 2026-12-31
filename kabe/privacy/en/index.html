@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy | Kabe</title>
-<meta name="description" content="Privacy policy for Kabe. No account is required, the developer operates no servers, and no personal data is collected.">
+<meta name="description" content="Privacy policy for Kabe. No account is required. The apps you block and your Screen Time data never leave your device. The app sends only anonymous usage statistics, which you can turn off in Settings.">
 <style>
 :root{color-scheme:light dark}
 *{box-sizing:border-box}
@@ -43,53 +43,76 @@ footer{border-color:#333;color:#9a9a9a}
 <div class="summary">
 <p>Summary</p>
 <ul>
-<li>No account is required. No personal data is collected.</li>
-<li>The developer operates no servers. Your app data stays on your device.</li>
-<li>No analytics, no ads, no tracking. Location access is never requested.</li>
+<li>No account is required. The app does not collect your name, email address, or anything else that identifies you.</li>
+<li>The developer operates no servers. Your groups and blocking rules stay on your device.</li>
+<li>From version 1.5.0, the app sends usage statistics, such as how often screens are opened and blocks are created, to help improve it. They do not identify you, and you can turn them off at any time under Privacy in the app's Settings.</li>
+<li>The apps and sites you block, group and block names, and Screen Time data are never sent.</li>
+<li>No ads, no tracking. Location access is never requested.</li>
 <li>By Apple's design, not even the developer can learn which apps you selected for blocking.</li>
 </ul>
 </div>
 
 <p>This policy applies to "Kabe", an iOS app provided by independent developer Yutaro Hayashi, and to this website.</p>
 
-<h2>1. Information we do not collect</h2>
+<h2>1. Information stored only on your device</h2>
 <p>Kabe requires no account, and every feature works without signing up. Your app groups, blocking rules, pending-change state, focus session state, and settings are all stored on your device.</p>
-<p>The developer operates no servers, so there is no mechanism by which the app could send personal data anywhere. Your name, email address, phone number, contacts, photos, and device identifiers are never collected.</p>
+<p>The developer operates no servers and has no means of receiving this content. Your name, email address, phone number, contacts, photos, and device-specific identifiers such as the advertising identifier (IDFA) are never collected.</p>
 
 <h2>2. Use of Screen Time (Family Controls)</h2>
 <p>Kabe blocks apps using Apple's Screen Time APIs (Family Controls, ManagedSettings, and DeviceActivity). The app asks for Screen Time authorization on first launch; this permission is used solely to block apps on your own device.</p>
-<p>By Apple's design, the apps you select for blocking are represented as opaque tokens. No third party — including the developer — can learn which apps you selected, and that information never leaves your device. The developer likewise receives no Screen Time statistics such as how long you use an app.</p>
+<p>By Apple's design, the apps you select for blocking are represented as opaque tokens. No third party — including the developer — can learn which apps you selected, and that information never leaves your device. The developer likewise receives no Screen Time statistics, such as how long you use an app, and does not learn whether you granted the permission. None of this is included in the usage statistics described below.</p>
 
-<h2>3. Tracking and advertising</h2>
-<p>No analytics SDK, A/B testing platform, advertising identifier (IDFA), or ad network is integrated. The app shows no ads. It uses no third-party SDKs and does not track you across other apps or websites.</p>
+<h2>3. Usage statistics (version 1.5.0 and later)</h2>
+<p>To learn which features are used, and where people get stuck or decide not to purchase, the app sends statistics about how Kabe itself is used. This is on by default. Turn off "Send usage statistics" under Privacy in the app's Settings, and nothing further is sent.</p>
+<ul>
+<li>The statistics are sent to the analytics service of PostHog, Inc. in the United States (PostHog Cloud, US data center).</li>
+<li>The following information is sent, along with the date and time:
+  <ul>
+  <li>That the app was opened or returned to, that it was opened for the first time (and whether setup had already been completed), that setup was finished, and which tab was opened</li>
+  <li>That a group or block was created, the kind of block (schedule or daily limit), and whether it was the first one</li>
+  <li>That a focus session was started, whether it was started in the app or from Siri, a widget, and so on, and its length as a range (up to 30 minutes, 31–60, 61–180, 181 or more)</li>
+  <li>That the waiting period for loosening a rule was started, and that the change was confirmed, canceled, or expired, along with the kind of change (changing a group, ending a focus session early, and so on)</li>
+  <li>That the purchase screen was opened and from where (a limit of the free version, or Settings), that a purchase or restore was started, and its result (completed, canceled, pending approval, failed, and so on)</li>
+  <li>Whether you have Pro, the number of groups and blocks as a range (for blocks: 0, 1, 2–3, 4 or more), the display language of the app (Japanese, English, Korean, or Traditional Chinese), the app and iOS versions, and whether the app was installed from the App Store or TestFlight</li>
+  <li>A random ID created when the app is first opened, and a random ID that groups events from the same period of use</li>
+  </ul>
+</li>
+<li>The apps and sites you block and how many there are, group and block names, the hours, weekdays, and limits of your blocks, how long you use your apps, and the state of the Screen Time permission are never sent.</li>
+<li>The random ID is not linked to your name, email address, Apple Account, or IDs in other apps. Deleting and reinstalling the app creates a new ID. It is not used to track you across other companies' apps or websites.</li>
+<li>PostHog is configured not to store IP addresses, so your country or region is not inferred either. Your device model and your device's language and region settings are not sent.</li>
+<li>When you turn off "Send usage statistics", that fact alone is sent once with a one-time random ID, so that the developer can know what share of people turn it off. It cannot be linked to your earlier use. After that nothing is sent, and any unsent statistics and the ID on your device are deleted. If you turn it on again, it starts with a new ID.</li>
+<li>The statistics are used only to consider improvements to the app. They are never sold or provided to third parties.</li>
+</ul>
 
-<h2>4. Location</h2>
+<h2>4. Tracking and advertising</h2>
+<p>No A/B testing platform, advertising identifier (IDFA), or ad network is integrated. The app shows no ads. It uses no third-party SDKs (the usage statistics are also sent by the app's own code) and does not track you across other apps or websites.</p>
+
+<h2>5. Location</h2>
 <p>Location access is never requested, obtained, or used.</p>
 
-<h2>5. Purchase information</h2>
-<p>The Pro upgrade is purchased through Apple's in-app purchase system. Apple processes the payment; the developer never receives your credit card number, address, Apple ID, or any other payment information. Purchase status is verified on your device through Apple's StoreKit.</p>
+<h2>6. Purchase information</h2>
+<p>The Pro upgrade is purchased through Apple's in-app purchase system. Apple processes the payment; the developer never receives your credit card number, address, Apple ID, or any other payment information. Purchase status is verified on your device through Apple's StoreKit. That a purchase was started, its result, and whether you have Pro are sent as part of the usage statistics (section 3), without any payment information.</p>
 
-<h2>6. Information Apple provides to the developer</h2>
-<p>Through App Store Connect, Apple provides the developer with statistics such as download counts, sales, and crash reports. These are aggregated and do not identify individuals, and some of them — crash reports, for example — are provided only if you have enabled "Share With App Developers" in iOS Settings. The developer has no other means of learning how the app is used.</p>
-
-<h2>7. Feedback form</h2>
-<p>The feedback form linked from the app and from the support page on this site is hosted on Google Forms (Google LLC). Anything you enter there is handled under Google's privacy policy. The form does not ask for personal information such as your name or email address.</p>
+<h2>7. Information Apple provides to the developer</h2>
+<p>Through App Store Connect, Apple provides the developer with statistics such as download counts, sales, and crash reports. These are aggregated and do not identify individuals, and some of them — crash reports, for example — are provided only if you have enabled "Share With App Developers" in iOS Settings. Apart from this and the usage statistics in section 3, the developer has no means of learning how the app is used.</p>
 
 <h2>8. If you contact us</h2>
-<p>If you email support, the developer receives your message and the sending email address. Email is received via Gmail (Google LLC).</p>
+<p>If you email support, the developer receives your message and the sending email address. An email created from "Contact" in the app already contains the app version, iOS version, and device model in its body; you can review and delete these before sending. Email is received via Gmail (Google LLC).</p>
 <p>What you send is used only to answer your inquiry and to address the issue afterwards. It is never used for marketing or provided to third parties, and it is deleted once it is no longer needed. If you would like it deleted sooner, just let us know.</p>
+<p>The feedback form linked from version 1.1.1 and earlier of the app is hosted on Google Forms (Google LLC). Anything entered there is handled under Google's privacy policy.</p>
 
 <h2>9. Children's privacy</h2>
-<p>This app is not directed at children under 13. Since no personal data is collected at all, no personal data is collected from children either.</p>
+<p>This app is not directed at children under 13. Since the app does not collect information that identifies you, it does not collect the names or email addresses of children either.</p>
 
 <h2>10. Deleting your data and your rights</h2>
-<p>Your app data lives on your device and the developer holds none of it, so deletion is entirely in your hands.</p>
+<p>Your groups, blocking rules, and settings live on your device and the developer holds none of them, so deletion is entirely in your hands.</p>
 <ul>
 <li>Groups and blocks can be deleted individually in the app (this loosens a rule, so the waiting period applies)</li>
 <li>Deleting the app also deletes the settings stored on your device</li>
 <li>Screen Time authorization can be revoked at any time from iOS Settings</li>
+<li>Usage statistics can be turned off at any time under Privacy in the app's Settings. Doing so also deletes any unsent statistics and the random ID on your device</li>
 </ul>
-<p>Because the developer holds no account for you, there is nothing to cancel and no data request to file. The only exception is an inquiry email you have already sent — contact us at the address below if you would like it deleted.</p>
+<p>Because the developer holds no account for you, there is nothing to cancel. Usage statistics that have already been sent contain nothing that identifies you, and the developer cannot tell whose they are, so individual requests to access or delete them cannot be fulfilled. If you would like an inquiry email you have already sent to be deleted, contact us at the address below.</p>
 
 <h2>11. About this website</h2>
 <p>This page is served by GitHub Pages (GitHub, Inc.). GitHub may record information such as IP addresses when the page is served. The developer does not receive those access logs. This site uses no analytics and no tracking cookies.</p>
@@ -102,7 +125,7 @@ footer{border-color:#333;color:#9a9a9a}
 Inquiries are accepted in English and Japanese.</p>
 
 <footer>
-<p>Effective: July 12, 2026 / Last updated: July 29, 2026</p>
+<p>Effective: July 12, 2026 / Last updated: December 31, 2026</p>
 <p>Developer: Yutaro Hayashi (independent developer)</p>
 <p><a href="/kabe/en/">Support</a> · <a href="/kabe/privacy/">日本語</a></p>
 </footer>
