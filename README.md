@@ -22,6 +22,8 @@ Google Cloud の OAuth 同意画面も、外部向けの本番モードにする
 | `maitsuki/privacy/index.html` | `/maitsuki/privacy/` | まいつき プライバシーポリシー（日本語のみ）**← ASC のプライバシーポリシーURL** |
 | `oshi-tsucho/index.html` | `/oshi-tsucho/` | 推し通帳 サポート（日本語のみ。アプリが日本語のみのため）**← ASC のサポートURL** |
 | `oshi-tsucho/privacy/index.html` | `/oshi-tsucho/privacy/` | 推し通帳 プライバシーポリシー（日本語のみ）**← ASC のプライバシーポリシーURL** |
+| `sudare/index.html` | `/sudare/` | Sudare サポート（日本語のみ。アプリが日本語のみのため）**← ASC のサポートURL** |
+| `sudare/privacy/index.html` | `/sudare/privacy/` | Sudare プライバシーポリシー（日本語のみ）**← ASC のプライバシーポリシーURL** |
 | `shizukuno/index.html` | `/shizukuno/` | YouTube チャンネル Shizukuno の紹介（日本語）**← Google OAuth のホームページ URL** |
 | `shizukuno/en/index.html` | `/shizukuno/en/` | 同上（英語） |
 | `shizukuno/privacy/index.html` | `/shizukuno/privacy/` | 投稿ツール Shizukuno Uploader のプライバシーポリシー（日本語）**← Google OAuth のプライバシーポリシー URL** |
